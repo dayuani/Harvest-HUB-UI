@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvest HUB - Register</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style/style.css">
+    
+</head>
+<body>
+    <div class="container-fluid g-0">
+        <div class="row g-0 register-container">
+            <div class="col-12 col-lg-6 form-side">
+                <h2 class="fw-bold mb-1">Get Started Now</h2>
+                <p class="text-muted mb-4">Enter your Credentials to access your account</p>
+
+                <form onsubmit="registerUser(event)">
+                    <div class="mb-3">
+                        <label>Nama</label>
+                        <input type="text" id="register-name" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" id="register-email" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label>Password</label>
+                        <input type="password" id="register-password" class="form-control">
+                    </div>
+
+                    <button class="btn btn-success w-100">Daftar</button>
+                </form>
+
+                
+                <p class="text-center mt-4 small">
+                    Have an account? <a href="login.html" class="text-success fw-bold text-decoration-none">Login</a>
+                </p>
+            </div>
+
+            <div class="col-lg-6 d-none d-lg-block ">
+                <img src="img/Bg-login.png" alt="">
+                </div>
+        </div>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

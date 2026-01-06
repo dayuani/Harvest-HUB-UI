@@ -1,0 +1,248 @@
+body 
+{ font-family: 'Poppins', sans-serif; background-color: #fff; }
+
+/* Navbar Customization */
+    .navbar-brand img { height: 40px; }
+    .nav-link { color: #333 !important; font-weight: ; margin: 0 10px; }
+    .nav-icons a { color: #333; font-size: 1.2rem; margin-left: 15px; text-decoration: none; }
+
+/* Styling Tombol Search di Modal */
+    .btn-search-submit {
+            background-color: #67b38a; /* Warna hijau khas Harvest HUB */
+            color: white;
+            font-weight: 600;
+            transition: 0.3s;
+            border: none;
+    }
+    
+/*Style Home Page */
+    .btn-search-submit:hover {
+            background-color: #569674;
+            color: white;
+    }
+
+    .search-box-custom .form-control:focus {
+            border-color: #ced4da;
+    }
+
+    .search-box-custom .input-group-text {
+            border-color: #ced4da;
+    }
+    /* Menentukan posisi di pojok kanan atas */
+    .modal-search-top-right {
+        position: absolute;
+        right: 20px;       /* Jarak dari kanan layar */
+        top: 70px;         /* Sesuaikan dengan tinggi navbar Anda agar pas di atas hero */            margin: 0;
+        width: 450px;      /* Lebar kotak search sesuai gambar */
+        max-width: 90vw;   /* Agar tetap aman di layar kecil */
+    }
+    /* Menghilangkan backdrop gelap jika ingin terlihat clean di atas hero */
+        .modal-backdrop.show {
+            opacity: 0.2; /* Sangat tipis atau ubah jadi 0 jika ingin tanpa bayangan hitam */
+        }
+
+        /* Animasi muncul dari atas */
+        .modal.fade .modal-search-top-right {
+            transform: translateY(-20px);
+            transition: transform 0.3s ease-out;
+        }
+
+        .modal.show .modal-search-top-right {
+            transform: translateY(0);
+        }
+
+     /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), 
+                url('../img/heading.png'); /* Jalur ke folder img */
+            
+            
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(5px);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .btn-discovery {
+            background-color: #67b38a;
+            color: white;
+            border-radius: 5px;
+            padding: 10px 30px;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .btn-discovery:hover { background-color: #569674; color: white; }
+
+        /* Category Section */
+        .category-card {
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .category-card:hover { transform: translateY(-5px); }
+        .category-card img { height: 180px; object-fit: cover; width: 100%; }
+        .category-title { padding: 15px; font-weight: 600; font-size: 1.2rem; }
+
+        .product-card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-img-container {
+            background-color: #f8f9fa; /* Background abu muda untuk meniru desain */
+            padding: 20px;
+            text-align: center;
+        }
+
+        .product-img-container img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain; /* Agar gambar tidak terpotong */
+        }
+
+        .product-info {
+            padding: 15px;
+            background: #fff;
+        }
+
+        .product-name {
+            font-size: 0.9rem;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .product-price {
+            font-weight: 600;
+            color: #67b38a; /* Warna hijau sesuai tombol */
+            text-align: right;
+            font-size: 1rem;
+        }
+
+        .expert-card {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            border: none;
+        }
+        .expert-card:hover {
+            transform: translateY(-5px);
+        }
+        .expert-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #eee;
+        }
+        .stars i {
+            font-size: 0.8rem;
+            margin: 0 1px;
+        }
+        footer {
+            background-color: #1a1a1a !important;
+        }
+        footer h6 {
+            font-weight: 600;
+        }
+        footer ul li {
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+        footer ul li:hover {
+            color: #fff;
+        }
+/*Style Login Page */
+ /* Layout Signup */
+        .signup-container { min-height: 80vh; }
+        
+        .image-side {
+            background-image: url('img/leaf-bg.jpg'); /* Ganti dengan path gambar daun Anda */
+            background-size: cover;
+            background-position: center;
+        }
+
+        .form-side { padding: 5% 10%; }
+        
+        .form-control {
+            border-radius: 8px;
+            padding: 10px 15px;
+            font-size: 0.9rem;
+            border: 1px solid #ddd;
+        }
+
+        .btn-signup {
+            background-color: #67b38a;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        .btn-signup:hover { background-color: #569674; color: white; }
+
+ /* Register Section */
+        .register-container { min-height: 90vh; display: flex; align-items: center; }
+        
+        .form-side { padding: 40px 8%; }
+        
+        .image-side {
+            background-image: url('img/heading.png'); 
+            background-size: cover;
+            background-position: center;
+            min-height: 90vh;
+        }
+
+        .form-control {
+            border-radius: 8px;
+            padding: 12px;
+            border: 1px solid #ced4da;
+            margin-bottom: 5px;
+        }
+
+        .btn-register {
+            background-color: #67b38a;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .btn-register:hover { background-color: #569674; color: white; }
+
+        
+        /* Responsif Mobile: Search otomatis melebar */
+        @media (max-width: 576px) {
+            .modal-search-top-right {
+                right: 5%;
+                left: 5%;
+                width: 90%;
+                top: 60px;
+            }
+        }

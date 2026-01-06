@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvest HUB - E-Commerce Pertanian</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="img/Logo-harvesthub.png" alt="Logo"> <span class="fw-bold text-success">Harvest HUB</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home.html">Kategori</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Produk.html">Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tenagakerja.html">Tenaga Kerja</a></li>
+                </ul>
+                <div class="nav-icons d-flex align-items-center">
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#searchModal"><i class="bi bi-search"></i></a>
+                    <!-- <a href="#" class="position-relative">
+                        <i class="bi bi-cart"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success" style="font-size: 0.6rem;">1</span>
+                    </a> -->
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-bell"></i></a>
+                    <!-- <a href="#"><i class="bi bi-person"></i></a> -->
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#searchPerson"><i class="bi bi-person"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-card">
+                <h1 class="fw-bold mb-2">Harvest HUB</h1>
+                <p class="text-muted mb-4">E-Commerce dan penyedia layanan jasa di bidang Pertanian dan Peternakan.</p>
+                <button class="btn btn-discovery">Discovery our collection</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold" id="kategori">Kategori</h2>
+            <p class="text-muted">Temukan produk yang anda inginkan</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="category-card card h-100">
+                    <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&q=80&w=500" alt="Buah">
+                    <div class="category-title">Buah</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="category-card card h-100">
+                    <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&q=80&w=500" alt="Obat">
+                    <div class="category-title">Obat</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="category-card card h-100">
+                    <img src="img/vegetable.png" alt="Sayur">
+                    <div class="category-title">Sayur</div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="category-card card h-100">
+                    <img src="img/alat-pertanian.png" alt="Peralatan">
+                    <div class="category-title">Peralatan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold" style="color: #2c3e50;">Produk</h2>
+            <p class="text-muted">Pesanlah untuk Anda atau untuk orang tercinta Anda</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="img/orange.png" alt="Jeruk">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Jeruk</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&q=80&w=500" alt="Bawang">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Bawang</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&q=80&w=500" alt="Daging Sapi">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Daging Sapi</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?auto=format&fit=crop&q=80&w=500" alt="Sayur Kol">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Sayur Kol</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&q=80&w=500" alt="Kentang">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Kentang</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="img/Alpukat.jpg" alt="Alpukat">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Alpukat</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="img/Wortel.jpg" alt="Wortel">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Wortel</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="img/Jeruk Nipis.jpg" alt="Jeruk Nipis">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Jeruk Nipis</div>
+                        <div class="product-price">Rp.15.000/Kg</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            
+            <a href="produk.html" class="btn btn-discovery px-5 py-2 text-decoration-none">Lihat Semua Produk</a>
+        </div>
+    </section>
+
+    <section class="py-5" style="background-color: #f1f8f5;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold" style="color: #1a2a47;">Ahli Pakar</h2>
+                <p class="text-muted">Ada keluhan terkait pertanian? Konsultasikan dengan Ahli Pakar</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-4">
+                    <div class="expert-card text-center p-4">
+                        <img src="https://via.placeholder.com/80" class="expert-img mb-3" alt="Ari Savitri">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star text-success"></i>
+                            <i class="bi bi-star text-success"></i>
+                            <i class="bi bi-star text-success"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Ari Savitri</h5>
+                        <p class="text-muted small">Ahli Pakar Strawberry</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="expert-card text-center p-4">
+                        <img src="https://via.placeholder.com/80" class="expert-img mb-3" alt="Herdy Juniawan">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Herdy Juniawan</h5>
+                        <p class="text-muted small">Ahli Pakar Daging Sapi</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="expert-card text-center p-4">
+                        <img src="https://via.placeholder.com/80" class="expert-img mb-3" alt="Lanang Purbhawa">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star-fill text-success"></i>
+                            <i class="bi bi-star text-success"></i>
+                        </div>
+                        <h5 class="fw-bold mb-1">Lanang Purbhawa</h5>
+                        <p class="text-muted small">Ahli Pakar Pertanian</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-5 mb-4 mb-md-0">
+                    <h3 class="text-success fw-bold mb-3">Harvest HUB</h3>
+                    <p class="text-secondary" style="max-width: 300px;">
+                        E-Commerce dan layanan konsultasi di bidang Pertanian dan Peternakan.
+                    </p>
+                </div>
+                <div class="col-md-2 col-6 mb-3">
+                    <h6 class="text-success mb-3">Contact</h6>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2">E-mail</li>
+                        <li class="mb-2">Facebook</li>
+                        <li>Instagram</li>
+                    </ul>
+                </div>
+                <div class="col-md-2 col-6 mb-3">
+                    <h6 class="text-success mb-3">About</h6>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2">Team</li>
+                        <li class="mb-2">Shipping</li>
+                        <li>Affiliate</li>
+                    </ul>
+                </div>
+                <div class="col-md-2 col-12">
+                    <h6 class="text-success mb-3">Info</h6>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2">Privacy Policies</li>
+                        <li>Terms & Conditions</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-secondary small mt-3">
+                ©Harvest HUB All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- CODE POP UP SEARCH -->
+    <div class="modal fade" id="searchModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-search-top-right">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-body p-2">
+                    <div class="input-group">
+                        <span class="input-group-text bg-white border-0">
+                            <i class="bi bi-search text-muted"></i>
+                        </span>
+                        <input type="text" class="form-control border-0 shadow-none" placeholder="Mangga Madu">
+                        <button class="btn btn-success px-4 fw-bold" type="button" style="background-color: #67b38a; border-radius: 8px;">
+                            Search
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="searchPerson" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-search-top-right">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 30px; width: 350px;">
+                <div class="modal-body p-4">
+                    
+                    <div class="text-end mb-2">
+                        <button type="button" class="btn border shadow-sm rounded-circle p-0" data-bs-dismiss="modal" style="width: 32px; height: 32px;">
+                            <i class="bi bi-chevron-up"></i>
+                        </button>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4 pb-2" style="cursor: pointer;">
+                        <div class="flex-shrink-0">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center overflow-hidden" 
+                                style="width: 70px; height: 70px; background-color: #0000FF;">
+                                <img src="img/Ceo.png" alt="Herdy" class="img-fluid" style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h6 class="fw-bold mb-0 text-dark">Dayuani</h6>
+                            <small class="text-muted">User</small>
+                        </div>
+                        <div>
+                            <i class="bi bi-chevron-right text-muted"></i>
+                        </div>
+                    </div>
+
+                    <div class="list-group list-group-flush mb-4">
+                        <a href="transaksi.html" class="list-group-item list-group-item-action border-0 d-flex justify-content-between align-items-center px-0 py-3 fw-500">
+                            Edit Profile
+                            <i class="bi bi-chevron-right text-muted"></i>
+                        </a>
+                    </div>
+
+                    <button class="btn w-100 py-2 fw-bold text-white shadow-sm" 
+                            style="background-color: #67b38a; border-radius: 15px;">
+                        Logout
+                    </button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="cart" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-search-top-right">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 30px; width: 350px;">
+                <div class="modal-body p-4">
+                    
+                    <div class="text-end mb-2">
+                        <button type="button" class="btn border shadow-sm rounded-circle p-0" data-bs-dismiss="modal" style="width: 32px; height: 32px;">
+                            <i class="bi bi-chevron-up"></i>
+                        </button>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-4 pb-2" style="cursor: pointer;">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#cart"><i class="bi bi-bell"></i></a>
+                        <div class="flex-grow-1 ms-3">
+                            <h6 class="fw-bold mb-0 text-dark">Wortel</h6>
+                            <small class="text-muted">Barang dalam Pengantaran</small>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+</body>
+</html>

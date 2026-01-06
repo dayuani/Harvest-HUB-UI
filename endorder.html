@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirm - Harvest HUB</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style/style.css">
+    <style>
+        body, html { height: 100%; margin: 0; font-family: 'Poppins', sans-serif; overflow-x: hidden; }
+        
+        /* Header Logo */
+        .header-logo { padding: 25px 0; position: absolute; width: 100%; z-index: 10; }
+        .logo-text { color: #1a4d2e; font-weight: 700; font-size: 1.4rem; text-decoration: none; }
+
+        /* Split Layout */
+        .split-left {
+            padding: 120px 5% 50px 10%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-color: #fff;
+        }
+
+        .split-right {
+            background-color: #f3f6f4; /* Warna abu-abu kehijauan sesuai gambar */
+            padding: 120px 10% 50px 5%;
+            min-height: 100vh;
+        }
+
+        /* Ikon Centang Besar */
+        .success-icon-wrapper {
+            width: 120px;
+            height: 120px;
+            border: 8px solid #a8d5ba;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        .success-icon-wrapper i {
+            font-size: 4rem;
+            color: #67b38a;
+        }
+
+        /* Teks Order */
+        .order-title { font-size: 2rem; font-weight: 700; margin-bottom: 5px; }
+        .order-number { color: #67b38a; font-weight: 600; letter-spacing: 1px; margin-bottom: 25px; }
+        .order-desc { color: #888; line-height: 1.6; max-width: 450px; margin-bottom: 40px; }
+
+        /* Breadcrumbs Style */
+        .order-nav { font-size: 0.9rem; margin-bottom: 20px; display: flex; gap: 10px; color: #888; }
+        .order-nav span.active { color: #333; font-weight: 600; }
+
+        /* Product Summary Box */
+        .product-summary {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .product-img-box {
+            width: 90px;
+            height: 90px;
+            background: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 10px;
+        }
+        .product-img-box img { max-width: 100%; }
+        .qty-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #67b38a;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+
+        /* Detail Harga */
+        .price-row { display: flex; justify-content: space-between; margin-bottom: 12px; color: #555; }
+        .total-row { border-top: 1px solid #ddd; padding-top: 20px; margin-top: 20px; display: flex; justify-content: space-between; align-items: flex-end; }
+
+        .btn-back {
+            background-color: #67b38a;
+            color: white;
+            border: none;
+            padding: 12px 45px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn-back:hover { background-color: #569674; color: white; }
+
+        @media (max-width: 991px) {
+            .split-right { min-height: auto; padding-top: 50px; }
+            .header-logo { position: relative; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-logo">
+    <div class="container">
+       <a class="navbar-brand" href="#">
+                <img src="img/Logo-harvesthub.png" alt="Logo"> <span class="fw-bold text-success">Harvest HUB</span>
+            </a>
+    </div>
+</header>
+
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <div class="col-lg-6 split-left">
+                
+
+                <div class="success-icon-wrapper">
+                    <i class="bi bi-check-lg"></i>
+                </div>
+
+                <h1 class="order-title">Order Confirm</h1>
+                <p class="order-number">ORDER #2039</p>
+                
+                <p class="order-desc">
+                    Terima kasih banyak atas pesanan Anda! Kami sangat menghargai kepercayaan Anda kepada kami. 
+                    Semoga produk atau layanan yang Anda pesan memenuhi harapan Anda.
+                </p>
+
+                <a href="index.html" class="btn-back">Back to shopping</a>
+            </div>
+
+            <div class="col-lg-6 split-right">
+                <div style="max-width: 450px;">
+                    <div class="product-summary">
+                        <div class="product-img-box me-3 shadow-sm">
+                            <img src="img/orange.png" alt="Jeruk Sunkist">
+                            <span class="qty-badge">2</span>
+                        </div>
+                        <div class="flex-grow-1">
+                            <h6 class="fw-bold mb-0">Jeruk Khas Kintamani</h6>
+                        </div>
+                        <div class="fw-bold">Rp. 15.000</div>
+                    </div>
+
+                    <hr class="my-4" style="border-color: #ddd;">
+
+                    <div class="price-row">
+                        <span>Subtotal</span>
+                        <span class="fw-bold text-dark">Rp. 30.000</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Shipping</span>
+                        <span class="text-success fw-bold">Free Shipping</span>
+                    </div>
+                    <div class="price-row">
+                        <span>Pajak 11%</span>
+                        <span class="fw-bold text-dark">Rp. 3.000</span>
+                    </div>
+
+                    <div class="total-row">
+                        <span class="h4 fw-bold">Total</span>
+                        <div class="text-end">
+                            <small class="text-muted d-block" style="font-size: 0.7rem;">IDR</small>
+                            <span class="h2 fw-bold" style="color: #333;">Rp. 33.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

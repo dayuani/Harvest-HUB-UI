@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment - Harvest HUB</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+<link rel="stylesheet" href="style/style.css">
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    overflow-x: hidden;
+}
+
+/* HEADER LOGO ONLY */
+.header-logo {
+    padding: 25px 0;
+}
+.logo-text {
+    color: #1a4d2e;
+    font-weight: 700;
+    font-size: 1.4rem;
+    text-decoration: none;
+}
+
+/* SPLIT LAYOUT */
+.split-left {
+    padding: 40px 0;
+}
+.split-right {
+    background-color: #f3f6f4;
+    min-height: 100vh;
+    padding: 60px 0;
+}
+
+/* INFO CARD */
+.info-card {
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 35px;
+}
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+.info-row:last-child { border-bottom: none; }
+.info-label {
+    color: #888;
+    min-width: 90px;
+}
+.info-value {
+    flex: 1;
+    font-weight: 500;
+    color: #333;
+}
+.edit-link {
+    color: #67b38a;
+    font-size: 0.85rem;
+    text-decoration: none;
+}
+
+/* SHIPPING METHOD */
+.shipping-method-box {
+    border: 2px solid #67b38a;
+    background-color: #f9fffb;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* PRODUCT SUMMARY */
+.product-summary-img {
+    width: 80px;
+    height: 80px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    position: relative;
+}
+.badge-qty {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #67b38a;
+    color: white;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #555;
+}
+.total-line {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+/* BUTTON */
+.btn-pay {
+    background-color: #67b38a;
+    color: white;
+    padding: 12px 40px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+}
+.btn-pay:hover {
+    background-color: #569674;
+    color: white;
+}
+
+@media (max-width: 991px) {
+    .split-right {
+        min-height: auto;
+        margin-top: 40px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER LOGO -->
+
+
+<div class="container-fluid p-0">
+<div class="row g-0">
+
+<!-- LEFT -->
+<div class="col-lg-6 split-left">
+    
+<div class="container" style="max-width: 540px; margin-left:auto; margin-right:30px;">
+<header class="header-logo">
+    <div class="container">
+       <a class="navbar-brand" href="#">
+                <img src="img/Logo-harvesthub.png" alt="Logo"> <span class="fw-bold text-success">Harvest HUB</span>
+            </a>
+    </div>
+</header>
+<div class="info-card">
+    <div class="info-row">
+        <span class="info-label">Kontak</span>
+        <span class="info-value">085235412854</span>
+        <a href="#" class="edit-link">Edit</a>
+    </div>
+    <div class="info-row">
+        <span class="info-label">Kirim ke</span>
+        <span class="info-value">Jl. Tj Sari, Goa Gong, Jimbaran</span>
+        <a href="#" class="edit-link">Edit</a>
+    </div>
+    <div class="info-row">
+        <span class="info-label">Metode</span>
+        <span class="info-value">COD</span>
+        <a href="#" class="edit-link">Edit</a>
+    </div>
+</div>
+
+<h5 class="fw-bold mb-3">Metode Pengiriman</h5>
+<div class="shipping-method-box mb-5">
+    <div class="form-check d-flex align-items-center w-100">
+        <input class="form-check-input me-3" type="radio" checked>
+        <label class="form-check-label d-flex justify-content-between w-100">
+            <span>J&T Express</span>
+            <span class="fw-bold">Free</span>
+        </label>
+    </div>
+</div>
+
+<div class="d-flex justify-content-between align-items-center">
+    <a href="#" class="text-success text-decoration-underline small">Back to details</a>
+    <button class="btn-pay">Bayar Sekarang</button>
+</div>
+
+</div>
+</div>
+
+<!-- RIGHT -->
+<div class="col-lg-6 split-right">
+<div class="container" style="max-width:500px; margin-left:40px;">
+
+<div class="d-flex align-items-center mb-4">
+    <div class="product-summary-img me-3">
+        <img src="https://via.placeholder.com/60" class="img-fluid">
+        <span class="badge-qty">2</span>
+    </div>
+    <div class="flex-grow-1">
+        <h6 class="fw-bold mb-0">Jeruk Khas Kintamani</h6>
+    </div>
+    <div class="fw-bold">Rp. 15.000</div>
+</div>
+
+<hr class="my-4">
+
+<div class="summary-line">
+    <span>Subtotal</span>
+    <span class="fw-bold">Rp. 30.000</span>
+</div>
+<div class="summary-line">
+    <span>Ongkir</span>
+    <span class="text-success fw-bold">Free Ongkir</span>
+</div>
+<div class="summary-line">
+    <span>Pajak 11%</span>
+    <span class="fw-bold">Rp. 3.000</span>
+</div>
+
+<div class="total-line">
+    <span class="h5 fw-bold">Total</span>
+    <span class="h4 fw-bold">Rp. 33.000</span>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
