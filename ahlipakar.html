@@ -63,7 +63,7 @@
     <section class="container py-5">
         <div class="row align-items-center">
             <div class="col-lg-6 order-2 order-lg-1 mt-4 mt-lg-0">
-                <h1 class="fw-bold display-4">Hello I'M <br> Dayu Ani</h1>
+                <h1 class="fw-bold display-4">Hello I'M <br> Diana</h1>
                 <p class="text-muted mt-3">
                     Saya adalah Ahli Pakar yang berpengalaman dalam budidaya dan perawatan Padi. 
                     Saya memiliki latar belakang dalam bidang Pertanian dan telah bekerja sebagai 
@@ -71,8 +71,20 @@
                 </p>
                 
                 <div class="d-flex gap-3 mb-5">
-                    <button class="btn btn-rent px-4"><i class="bi bi-whatsapp"></i> Rent Now!</button>
-                    <button class="btn btn-outline-success px-4" style="border-radius: 8px; font-weight: 600;"><i class="bi bi-download me-2"></i> Download CV</button>
+                    <button 
+                        class="btn btn-rent px-4"
+                        onclick="openWA()"
+                        >
+                        <i class="bi bi-whatsapp"></i> Rent Now!
+                        </button>
+                    <!-- <button class="btn btn-outline-success px-4" style="border-radius: 8px; font-weight: 600;"><i class="bi bi-download me-2"></i> Download CV</button> -->
+                     <button 
+  class="btn btn-outline-success px-4"
+  style="border-radius: 8px; font-weight: 600;"
+  onclick="downloadCV()"
+>
+  <i class="bi bi-download me-2"></i> Download CV
+</button>
                 </div>
 
                 <div class="row g-3">
@@ -228,5 +240,6 @@
             </div>
         </div>
     </div>
+    <script src="js/script.js"></script>
 </body>
 </html>

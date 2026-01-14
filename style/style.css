@@ -236,7 +236,9 @@ body
 
         .btn-register:hover { background-color: #569674; color: white; }
 
-        
+        .no-underline{
+            text-decoration: none;
+        }
         /* Responsif Mobile: Search otomatis melebar */
         @media (max-width: 576px) {
             .modal-search-top-right {
